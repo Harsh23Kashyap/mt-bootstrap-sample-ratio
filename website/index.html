@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>How wide is a compare-mt bootstrap interval?</title>
+  <meta name="description" content="An independent check of compare-mt's paired bootstrap: the default sample ratio of 0.5 against a full resample of ratio 1.0, on the released PBMT and NMT outputs.">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <p class="kicker">An independent study of compare-mt, a tool for comparing machine translation outputs</p>
+    <h1>How wide is a <span class="nowrap">compare-mt</span> bootstrap interval?</h1>
+  </header>
+  <main id="main">
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" hidden>
+      <p>The saved results could not be loaded. The page needs <code>data.json</code> from the same folder; check the connection and try again.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+    <div id="app" hidden>
+      <div class="split">
+        <section class="lead" aria-labelledby="q-head">
+          <h2 id="q-head">The question</h2>
+          <p>compare-mt reports a 95 percent interval for each system's corpus score by paired bootstrap resampling. Version 0.2.10 resamples half the sentences (sample_ratio 0.5) in each sample by default, where the classic bootstrap draws all of them. Does that default make the reported interval wider, and by how much?</p>
+          <h3>What the paper showed: Table 1, all 2,445 sentences of the released Slovak-English outputs</h3>
+          <p>The paper compares a phrase-based (PBMT) and a neural (NMT) system. NMT scores higher BLEU, the two tie on RIBES, and NMT writes shorter output. We reran compare-mt 0.2.10 on the released outputs and matched 6 of 6 point scores to within 0.005.</p>
+          <div class="scroll-region" role="region" aria-label="Table 1 point scores, reproduced" tabindex="0">
+            <table class="t1">
+              <caption>Table 1 point scores as reproduced by compare-mt 0.2.10</caption>
+              <thead><tr><th scope="col">Score</th><th scope="col">PBMT</th><th scope="col">NMT</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">BLEU</th><td>22.43</td><td>24.03</td></tr>
+                <tr><th scope="row">RIBES</th><td>80.00</td><td>80.00</td></tr>
+                <tr><th scope="row">Length ratio</th><td>0.9479</td><td>0.9382</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <section class="finding" aria-labelledby="f-head">
+          <h2 id="f-head">Our finding: ratio 0.5 against ratio 1.0, lines 1,001 to 2,445, 4 of 4 seeds</h2>
+          <p class="big"><span class="fig">1.403</span> times as wide</p>
+          <p>The 95 percent BLEU interval at ratio 0.5 was 1.403 times as wide as at ratio 1.0 on 1,445 held-out sentences, the mean over 4 of 4 seeds with 1,000 samples per ratio per seed. The interval on that mean is <span class="fig">[1.2996, 1.5060]</span>.</p>
+          <p><strong>Verdict by the rule fixed before the run: inconclusive.</strong> The lower bound (1.2996) falls 0.0004 below 1.30, and the half-width, 0.103, is about twice the 0.05 precision floor.</p>
+          <p class="control">Control, same seeds and sentences: BLEU intervals averaged 1.92 points wide at ratio 1.0 and 2.68 points at ratio 0.5, over 8 intervals (4 seeds x 2 systems).</p>
+          <figure class="ruler-fig">
+            <div id="ruler" class="ruler" role="img" aria-label="Width ratio per seed: 1.465, 1.406, 1.313 and 1.429. Mean 1.403, 95 percent interval 1.2996 to 1.5060. Square root of 2 is 1.414; the supporting range starts at 1.30."></div>
+            <figcaption>Width ratio (ratio 0.5 over ratio 1.0) for each of 4 seeds, lines 1,001 to 2,445. Bracket: the 95 percent interval on the mean. Dashed line: square root of 2 (1.414). Solid line: 1.30, where the supporting range starts.</figcaption>
+          </figure>
+          <p><a class="action" href="#bench">Inspect one seed's intervals</a></p>
+        </section>
+      </div>
+
+      <section id="bench" class="bench" aria-labelledby="b-head">
+        <h2 id="b-head">Seed bench: BLEU interval widths on lines 1,001 to 2,445, ratio 0.5 against ratio 1.0</h2>
+        <p class="note">Pick a seed. Each bracket pair is one system's 95 percent BLEU interval from 1,000 samples, drawn to scale on a ruler of BLEU points and centred on the system, since the run saved widths, not end points. Seed 0 is shown first.</p>
+        <div class="bench-controls">
+          <div id="seeds" role="radiogroup" aria-label="Seed" class="seeds"></div>
+          <div class="play">
+            <button id="play" type="button">Play</button>
+            <span id="playstate" class="muted" aria-live="polite">paused</span>
+          </div>
+        </div>
+        <div id="brackets" class="brackets"></div>
+        <dl id="facts" class="pair-list facts"></dl>
+        <p id="compare" class="compare"></p>
+        <div class="export-row">
+          <button id="export" type="button" class="secondary">Export this seed as JSON</button>
+          <span class="muted">The file carries the data hash and claim ids; <code>tools/check_export.py</code> recomputes the ratio and accepts or rejects it.</span>
+        </div>
+      </section>
+
+      <section class="more" aria-label="Details">
+        <details>
+          <summary>The paper: compare-mt (arXiv 1903.07926v2)</summary>
+          <p>compare-mt takes a reference file and the outputs of two or more systems and reports where they differ: corpus scores with intervals and pairwise significance, word accuracy bucketed by training frequency, sentence buckets, n-gram differences and example sentences. Its significance test is the paired bootstrap of Koehn (2004): draw sentence ids with replacement, score both systems on the same draw, repeat, then take the middle 95 percent of the sample scores as the interval and count how often each system wins.</p>
+        </details>
+        <details>
+          <summary>Reproduction: Table 1 point scores on all 2,445 sentences</summary>
+          <p>compare-mt 0.2.10 reproduced 6 of 6 full-set point scores in Table 1 to within 0.005: BLEU 22.43 and 24.03, RIBES 80.00 and 80.00, length ratio 0.9479 and 0.9382. Label: released-output replay.</p>
+          <p>compare-mt 0.2.10 crashes when it bootstraps the length ratio with no source file (TypeError, sign_utils.py line 56), although the paper's appendix command does exactly that. The study scored length from its own per-sentence length cache instead.</p>
+        </details>
+        <details>
+          <summary>Extension: sample ratio 0.5 against 1.0 on lines 1,001 to 2,445</summary>
+          <p>Same seed, same sentences and the same scorer cache at both ratios; only the share of sentences drawn per sample changes. The square root of 2 (1.414), the value the 1/m variance argument predicts, lies inside the interval on the mean.</p>
+          <p>The four seed ratios were 1.465, 1.406, 1.313 and 1.429.</p>
+          <p>Length ratio score, same setup: the width ratio averaged 1.416 over 4 of 4 seeds, interval [1.358, 1.474], half-width 0.058; mean width 0.0187 at ratio 1.0 and 0.0265 at ratio 0.5.</p>
+        </details>
+        <details>
+          <summary>Methods and limits</summary>
+          <p>The design was underpowered: seed-to-seed SD on the evaluation lines was 0.065, while the 4-seed design assumed 0.023, measured over 5 seeds on lines 1 to 1,000.</p>
+          <p>One language pair, two systems and two scores. The independent unit is the seed; clustering of sentences by TED talk is not modelled. A wider interval at ratio 0.5 does not say which ratio is right for a given use; it measures how much the default changes the reported width.</p>
+        </details>
+        <details>
+          <summary>Evidence and checks</summary>
+          <p>A separately implemented validation passed 9 of 9 checks with a maximum absolute difference of 0 across the 8 per-seed records and rejected 9 of 9 planted corruptions. A clean rerun matched 76 of 76 fields within 1e-9.</p>
+          <p>Not run: more seeds, the Figure 2 training-frequency run and a novelty search.</p>
+          <ul id="claim-list" class="claims"></ul>
+        </details>
+        <details>
+          <summary>Sources and licenses</summary>
+          <ul>
+            <li>Paper: <a href="https://arxiv.org/abs/1903.07926v2">compare-mt, arXiv 1903.07926v2</a>, arXiv default license.</li>
+            <li>Code and example outputs: <a href="https://github.com/neulab/compare-mt">neulab/compare-mt</a>, BSD 3-Clause; installed from PyPI as compare-mt 0.2.10. The site shows scores and widths only, no sentences from the example data.</li>
+            <li>Design review method: Unslop by Damir Sokolovsky, CC BY 4.0.</li>
+          </ul>
+        </details>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of the compare-mt paper (arXiv 1903.07926v2); not affiliated with or endorsed by its authors.</p>
+  </footer>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

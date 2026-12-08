@@ -1,0 +1,96 @@
+{
+ "paper": {
+  "note": "slopscan-ignore: ai-vocab (verbatim paper title)",
+  "title": "compare-mt: A Tool for Holistic Comparison of Language Generation Systems",
+  "version": "arXiv 1903.07926v2",
+  "url": "https://arxiv.org/abs/1903.07926v2",
+  "pdf_sha256": "9a1e4cdeb32916cd6e4bf534b6987e10433e8f517621993d996eb8fb52ff4d33"
+ },
+ "depth": "express",
+ "sections_read": [
+  "Abstract",
+  "1 Introduction",
+  "2 Basic Analysis using compare-mt",
+  "3 Advanced Features",
+  "4 Example Use-cases",
+  "5 Related Research and Tools",
+  "6 Conclusion",
+  "A Example Command"
+ ],
+ "pages_total": 11,
+ "pages_read": 9,
+ "pages_skimmed": 2,
+ "pages_read_list": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  10,
+  11
+ ],
+ "pages_skimmed_list": [
+  8,
+  9
+ ],
+ "figures_total": 7,
+ "tables_total": 4,
+ "figures_inspected": [
+  "Table 1 (page 2, as image)",
+  "Figure 2 (page 2, as image)",
+  "Figure 1 (text)",
+  "Figures 3 to 6 (text extraction, axis labels only)",
+  "Tables 2 to 4 (text)",
+  "Figure 7 (text)"
+ ],
+ "code": {
+  "repo": "https://github.com/neulab/compare-mt",
+  "commit": "fad7ea764f78833d847fe520339ac9605a959ae4",
+  "license": "BSD-3-Clause",
+  "files_read": [
+   {
+    "path": "compare_mt/sign_utils.py",
+    "lines": 86
+   },
+   {
+    "path": "compare_mt/compare_mt_main.py",
+    "lines": 76
+   },
+   {
+    "path": "compare_mt/scorers.py",
+    "lines": 60
+   },
+   {
+    "path": "compare_mt/reporters.py",
+    "lines": 20
+   },
+   {
+    "path": "requirements.txt",
+    "lines": 5
+   },
+   {
+    "path": "LICENSE",
+    "lines": 5
+   }
+  ]
+ },
+ "excluded": [
+  {
+   "path": "pages 8-9",
+   "reason": "reference list, skimmed"
+  },
+  {
+   "path": "compare_mt/bucketers.py, ngram_utils.py, compare_ll_main.py",
+   "reason": "not on the Table 1 code path; Fig. 2 bucketer to be read at the design stage"
+  }
+ ],
+ "open_questions": [
+  "sign_utils.py: the tie counter uses if/else after a second if, so wins[i][2] also increments when left wins; does this affect any reported number, or only the unused tie ratio?",
+  "No default seed (--seed defaults to None), so bootstrap intervals and p-values differ between runs; how much do Table 1 intervals move across seeds?",
+  "Bootstrap draws n*0.5 sentences per sample (sample_ratio=0.5), not n; how do intervals change at ratio 1.0?",
+  "Does the current release (0.2.10) reproduce Table 1 BLEU 22.43 and 24.03 exactly, given the paper used a 2019 version?",
+  "Section 2 text says 'Fig. 1 shows the concrete results' of the aggregate analysis; the results are in Table 1."
+ ]
+}

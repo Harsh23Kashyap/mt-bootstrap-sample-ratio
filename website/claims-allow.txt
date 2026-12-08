@@ -1,0 +1,6 @@
+# Structural numbers: arXiv identifier, citation year, license version
+1903
+07926
+1903.07926
+2004
+4.0

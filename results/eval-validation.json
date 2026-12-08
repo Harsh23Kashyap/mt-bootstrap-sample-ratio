@@ -1,0 +1,123 @@
+{
+ "validator": "validate/validate_eval.py",
+ "label": "separately implemented local validation",
+ "inputs": {
+  "results/eval/progress.jsonl": "c13d4765f30cab6ecd36340cda43834b6563d17ba173b5871b1e2a08d5b56264",
+  "results/eval/summary.json": "2e96f97bc825adda925e8c24fadb553ea6e47222799fd7738551afeadd30ca14",
+  "private/upstream/compare-mt/example/ted.ref.eng": "34531e41124cfdf7bada0c23c4f64a60fc89648b555b3946aa35950f87a75a6f",
+  "private/upstream/compare-mt/example/ted.sys1.eng": "df2655692c322caefde1d18d22c67c8da91100f245cb9ae1def0b1ae6d9a7b1b",
+  "private/upstream/compare-mt/example/ted.sys2.eng": "7ce1e028c3bb56197882015d7bd01b7816ca184ebba94a913ac34f44d1c6bf7f"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "input sha256 match FEASIBILITY.md",
+   "ok": true,
+   "detail": "{\"ted.ref.eng\": true, \"ted.sys1.eng\": true, \"ted.sys2.eng\": true}"
+  },
+  {
+   "name": "each text file has 2,445 lines",
+   "ok": true,
+   "detail": "{\"ted.ref.eng\": 2445, \"ted.sys1.eng\": 2445, \"ted.sys2.eng\": 2445}"
+  },
+  {
+   "name": "evaluation lines 1,001 to 2,445 do not overlap dev lines 1 to 1,000",
+   "ok": true,
+   "detail": "split by line index"
+  },
+  {
+   "name": "full-set BLEU identity against the baseline values 22.4309 and 24.0322",
+   "ok": true,
+   "detail": "22.430879, 24.032153"
+  },
+  {
+   "name": "progress has 8 records, one per (score, seed), in run order",
+   "ok": true,
+   "detail": "8 records"
+  },
+  {
+   "name": "summary counts",
+   "ok": true,
+   "detail": "n=1445 seeds=[0, 1, 2, 3] num_samples=1000"
+  },
+  {
+   "name": "per-seed widths and ratios recomputed from text",
+   "ok": true,
+   "detail": "max abs diff 0"
+  },
+  {
+   "name": "bleu summary mean, sd and t(3) interval",
+   "ok": true,
+   "detail": "mean 1.402818 ci [1.299616, 1.506020]"
+  },
+  {
+   "name": "length summary mean, sd and t(3) interval",
+   "ok": true,
+   "detail": "mean 1.415802 ci [1.357555, 1.474049]"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap the first two progress records",
+   "rejected": true
+  },
+  {
+   "name": "reorder: reverse the BLEU ratio list in summary",
+   "rejected": true
+  },
+  {
+   "name": "score change: BLEU seed 2 ratio plus 0.01",
+   "rejected": true
+  },
+  {
+   "name": "score change: BLEU mean plus 1e-6",
+   "rejected": true
+  },
+  {
+   "name": "membership change: drop BLEU seed 3",
+   "rejected": true
+  },
+  {
+   "name": "membership change: relabel seed 1 as seed 7",
+   "rejected": true
+  },
+  {
+   "name": "membership change: summary n 1444",
+   "rejected": true
+  },
+  {
+   "name": "label flip: swap score labels of BLEU seed 0 and length seed 0",
+   "rejected": true
+  },
+  {
+   "name": "label flip: swap bleu and length blocks in summary",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 1.4028180697511154,
+  "primary_sd": 0.06486610213128294,
+  "primary_ci95": [
+   1.2996161012602443,
+   1.5060200382419866
+  ],
+  "primary_half_width": 0.10320196849087115,
+  "primary_verdict_by_protocol_rule": "inconclusive",
+  "bleu_ratios": [
+   1.4645419613098611,
+   1.4056333364468538,
+   1.312572557568443,
+   1.4285244236793038
+  ],
+  "length_ratio_mean": 1.4158022878058392,
+  "length_ci95": [
+   1.3575552734594976,
+   1.4740493021521808
+  ],
+  "full_set_bleu": [
+   22.430878891820928,
+   24.032152664733033
+  ],
+  "n_eval": 1445
+ }
+}

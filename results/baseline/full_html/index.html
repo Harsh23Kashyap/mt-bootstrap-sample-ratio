@@ -1,0 +1,1147 @@
+<html>
+<head>
+<link rel="stylesheet" href="/mt-bootstrap-sample-ratio/compare_mt.css">
+</head>
+<script>
+
+function showhide(elem) {
+  var x = document.getElementById(elem);
+  if (x.style.display === "none") {
+    x.style.display = "block";
+  } else {
+    x.style.display = "none";
+  }
+}
+
+</script>
+<body>
+<h1>compare-mt Analysis Report</h1>
+ <h2>Aggregate Scores</h2>
+<table border="1">
+<caption> BLEU </caption><tr> <th>  </th>
+  <th> PBMT </th>
+  <th> NMT </th> </tr><tr> <th> BLEU </th>
+  <td> 22.4309 </td>
+  <td> 24.0322 </td> </tr>
+</table>
+ <br/><button onclick="showhide('001_latex')">Show/Hide LaTeX</button> <br/><pre id="001_latex" style="display:none">\begin{table}[t]
+  \centering
+  \begin{tabular}{c||cc}
+ & PBMT & NMT \\ \hline \hline
+BLEU & 22.4309 & 24.0322 \\
+  \end{tabular}
+  \caption{Caption}
+  \label{tab:table001}
+\end{table}</pre><img src="/mt-bootstrap-sample-ratio/001-score-bleu.png" alt="Score Comparison"> <br/><button onclick="showhide('001-score-bleu_latex')">Show/Hide LaTeX</button> <br/><pre id="001-score-bleu_latex" style="display:none">\begin{figure}[h]
+  \centering
+  \includegraphics{001-score-bleu.pdf}
+  \caption{Score Comparison}
+  \label{fig:001-score-bleu}
+\end{figure}</pre>
+<table border="1">
+<caption> RIBES </caption><tr> <th>  </th>
+  <th> PBMT </th>
+  <th> NMT </th> </tr><tr> <th> RIBES </th>
+  <td> 80.0020 </td>
+  <td> 79.9978 </td> </tr>
+</table>
+ <br/><button onclick="showhide('002_latex')">Show/Hide LaTeX</button> <br/><pre id="002_latex" style="display:none">\begin{table}[t]
+  \centering
+  \begin{tabular}{c||cc}
+ & PBMT & NMT \\ \hline \hline
+RIBES & 80.0020 & 79.9978 \\
+  \end{tabular}
+  \caption{Caption}
+  \label{tab:table002}
+\end{table}</pre><img src="/mt-bootstrap-sample-ratio/002-score-ribes.png" alt="Score Comparison"> <br/><button onclick="showhide('002-score-ribes_latex')">Show/Hide LaTeX</button> <br/><pre id="002-score-ribes_latex" style="display:none">\begin{figure}[h]
+  \centering
+  \includegraphics{002-score-ribes.pdf}
+  \caption{Score Comparison}
+  \label{fig:002-score-ribes}
+\end{figure}</pre>
+<table border="1">
+<caption> length ratio </caption><tr> <th>  </th>
+  <th> PBMT </th>
+  <th> NMT </th> </tr><tr> <th> length ratio </th>
+  <td> 0.9479 (ref=48183, out=45672) </td>
+  <td> 0.9382 (ref=48183, out=45207) </td> </tr>
+</table>
+ <br/><button onclick="showhide('003_latex')">Show/Hide LaTeX</button> <br/><pre id="003_latex" style="display:none">\begin{table}[t]
+  \centering
+  \begin{tabular}{c||cc}
+ & PBMT & NMT \\ \hline \hline
+length ratio & 0.9479 (ref=48183, out=45672) & 0.9382 (ref=48183, out=45207) \\
+  \end{tabular}
+  \caption{Caption}
+  \label{tab:table003}
+\end{table}</pre><img src="/mt-bootstrap-sample-ratio/003-score-lengthrat.png" alt="Score Comparison"> <br/><button onclick="showhide('003-score-lengthrat_latex')">Show/Hide LaTeX</button> <br/><pre id="003-score-lengthrat_latex" style="display:none">\begin{figure}[h]
+  \centering
+  \includegraphics{003-score-lengthrat.pdf}
+  \caption{Score Comparison}
+  \label{fig:003-score-lengthrat}
+\end{figure}</pre>
+<h2>Word Accuracies</h2>
+<table border="1">
+<caption> word fmeas by frequency bucket </caption><tr> <th> frequency </th>
+  <th> PBMT </th>
+  <th> NMT </th>
+  <th> Examples </th> </tr><tr> <th> <1 </th>
+  <td> 0.0000 </td>
+  <td> 0.0000 </td>
+  <td> <a href="/mt-bootstrap-sample-ratio/004-wordacc-frequency.html#bucket0">Examples</a> </td> </tr><tr> <th> 1 </th>
+  <td> 0.3680 </td>
+  <td> 0.2548 </td>
+  <td> <a href="/mt-bootstrap-sample-ratio/004-wordacc-frequency.html#bucket1">Examples</a> </td> </tr><tr> <th> 2 </th>
+  <td> 0.4481 </td>
+  <td> 0.3506 </td>
+  <td> <a href="/mt-bootstrap-sample-ratio/004-wordacc-frequency.html#bucket2">Examples</a> </td> </tr><tr> <th> 3 </th>
+  <td> 0.5122 </td>
+  <td> 0.3941 </td>
+  <td> <a href="/mt-bootstrap-sample-ratio/004-wordacc-frequency.html#bucket3">Examples</a> </td> </tr><tr> <th> 4 </th>
+  <td> 0.5155 </td>
+  <td> 0.4403 </td>
+  <td> <a href="/mt-bootstrap-sample-ratio/004-wordacc-frequency.html#bucket4">Examples</a> </td> </tr><tr> <th> [5,10) </th>
+  <td> 0.5574 </td>
+  <td> 0.5030 </td>
+  <td> <a href="/mt-bootstrap-sample-ratio/004-wordacc-frequency.html#bucket5">Examples</a> </td> </tr><tr> <th> [10,100) </th>
+  <td> 0.5543 </td>
+  <td> 0.5326 </td>
+  <td> <a href="/mt-bootstrap-sample-ratio/004-wordacc-frequency.html#bucket6">Examples</a> </td> </tr><tr> <th> [100,1000) </th>
+  <td> 0.6161 </td>
+  <td> 0.6271 </td>
+  <td> <a href="/mt-bootstrap-sample-ratio/004-wordacc-frequency.html#bucket7">Examples</a> </td> </tr><tr> <th> >=1000 </th>
+  <td> 0.7448 </td>
+  <td> 0.7585 </td>
+  <td> <a href="/mt-bootstrap-sample-ratio/004-wordacc-frequency.html#bucket8">Examples</a> </td> </tr>
+</table>
+ <br/><button onclick="showhide('124_latex')">Show/Hide LaTeX</button> <br/><pre id="124_latex" style="display:none">\begin{table}[t]
+  \centering
+  \begin{tabular}{c||ccc}
+frequency & PBMT & NMT \\ \hline \hline
+\textless1 & 0.0000 & 0.0000 \\
+1 & 0.3680 & 0.2548 \\
+2 & 0.4481 & 0.3506 \\
+3 & 0.5122 & 0.3941 \\
+4 & 0.5155 & 0.4403 \\
+{[}5,10) & 0.5574 & 0.5030 \\
+{[}10,100) & 0.5543 & 0.5326 \\
+{[}100,1000) & 0.6161 & 0.6271 \\
+\textgreater=1000 & 0.7448 & 0.7585 \\
+  \end{tabular}
+  \caption{Caption}
+  \label{tab:table124}
+\end{table}</pre><img src="/mt-bootstrap-sample-ratio/004-wordacc-frequency-fmeas.png" alt="Word Accuracy Analysis"> <br/><button onclick="showhide('004-wordacc-frequency-fmeas_latex')">Show/Hide LaTeX</button> <br/><pre id="004-wordacc-frequency-fmeas_latex" style="display:none">\begin{figure}[h]
+  \centering
+  \includegraphics{004-wordacc-frequency-fmeas.pdf}
+  \caption{Word Accuracy Analysis}
+  \label{fig:004-wordacc-frequency-fmeas}
+\end{figure}</pre>
+<h2>Sentence Buckets</h2>
+<table border="1">
+<caption> bucket type: length, statistic type: BLEU </caption><tr> <th> length </th>
+  <th> PBMT </th>
+  <th> NMT </th> </tr><tr> <th> <10 </th>
+  <td> 23.3613 </td>
+  <td> 26.3236 </td> </tr><tr> <th> [10,20) </th>
+  <td> 22.0618 </td>
+  <td> 24.8458 </td> </tr><tr> <th> [20,30) </th>
+  <td> 22.4301 </td>
+  <td> 24.0137 </td> </tr><tr> <th> [30,40) </th>
+  <td> 20.4857 </td>
+  <td> 22.0523 </td> </tr><tr> <th> [40,50) </th>
+  <td> 21.3550 </td>
+  <td> 22.2325 </td> </tr><tr> <th> [50,60) </th>
+  <td> 22.4186 </td>
+  <td> 22.8380 </td> </tr><tr> <th> >=60 </th>
+  <td> 25.9409 </td>
+  <td> 24.1902 </td> </tr>
+</table>
+ <br/><button onclick="showhide('125_latex')">Show/Hide LaTeX</button> <br/><pre id="125_latex" style="display:none">\begin{table}[t]
+  \centering
+  \begin{tabular}{c||cc}
+length & PBMT & NMT \\ \hline \hline
+\textless10 & 23.3613 & 26.3236 \\
+{[}10,20) & 22.0618 & 24.8458 \\
+{[}20,30) & 22.4301 & 24.0137 \\
+{[}30,40) & 20.4857 & 22.0523 \\
+{[}40,50) & 21.3550 & 22.2325 \\
+{[}50,60) & 22.4186 & 22.8380 \\
+\textgreater=60 & 25.9409 & 24.1902 \\
+  \end{tabular}
+  \caption{Caption}
+  \label{tab:table125}
+\end{table}</pre><img src="/mt-bootstrap-sample-ratio/005-sent-length-bleu.png" alt="Sentence Bucket Analysis"> <br/><button onclick="showhide('005-sent-length-bleu_latex')">Show/Hide LaTeX</button> <br/><pre id="005-sent-length-bleu_latex" style="display:none">\begin{figure}[h]
+  \centering
+  \includegraphics{005-sent-length-bleu.pdf}
+  \caption{Sentence Bucket Analysis}
+  \label{fig:005-sent-length-bleu}
+\end{figure}</pre>
+<table border="1">
+<caption> bucket type: len(output)-len(reference), statistic type: count </caption><tr> <th> lengthdiff </th>
+  <th> PBMT </th>
+  <th> NMT </th> </tr><tr> <th> <-20 </th>
+  <td> 0 </td>
+  <td> 9 </td> </tr><tr> <th> [-20,-10) </th>
+  <td> 39 </td>
+  <td> 51 </td> </tr><tr> <th> [-10,-5) </th>
+  <td> 194 </td>
+  <td> 182 </td> </tr><tr> <th> -5 </th>
+  <td> 107 </td>
+  <td> 93 </td> </tr><tr> <th> -4 </th>
+  <td> 127 </td>
+  <td> 153 </td> </tr><tr> <th> -3 </th>
+  <td> 219 </td>
+  <td> 194 </td> </tr><tr> <th> -2 </th>
+  <td> 296 </td>
+  <td> 275 </td> </tr><tr> <th> -1 </th>
+  <td> 330 </td>
+  <td> 344 </td> </tr><tr> <th> 0 </th>
+  <td> 394 </td>
+  <td> 423 </td> </tr><tr> <th> 1 </th>
+  <td> 263 </td>
+  <td> 256 </td> </tr><tr> <th> 2 </th>
+  <td> 173 </td>
+  <td> 187 </td> </tr><tr> <th> 3 </th>
+  <td> 115 </td>
+  <td> 97 </td> </tr><tr> <th> 4 </th>
+  <td> 73 </td>
+  <td> 58 </td> </tr><tr> <th> 5 </th>
+  <td> 41 </td>
+  <td> 44 </td> </tr><tr> <th> [6,11) </th>
+  <td> 66 </td>
+  <td> 67 </td> </tr><tr> <th> [11,21) </th>
+  <td> 8 </td>
+  <td> 12 </td> </tr><tr> <th> >=21 </th>
+  <td> 0 </td>
+  <td> 0 </td> </tr>
+</table>
+ <br/><button onclick="showhide('126_latex')">Show/Hide LaTeX</button> <br/><pre id="126_latex" style="display:none">\begin{table}[t]
+  \centering
+  \begin{tabular}{c||cc}
+lengthdiff & PBMT & NMT \\ \hline \hline
+\textless-20 & 0 & 9 \\
+{[}-20,-10) & 39 & 51 \\
+{[}-10,-5) & 194 & 182 \\
+-5 & 107 & 93 \\
+-4 & 127 & 153 \\
+-3 & 219 & 194 \\
+-2 & 296 & 275 \\
+-1 & 330 & 344 \\
+0 & 394 & 423 \\
+1 & 263 & 256 \\
+2 & 173 & 187 \\
+3 & 115 & 97 \\
+4 & 73 & 58 \\
+5 & 41 & 44 \\
+{[}6,11) & 66 & 67 \\
+{[}11,21) & 8 & 12 \\
+\textgreater=21 & 0 & 0 \\
+  \end{tabular}
+  \caption{Caption}
+  \label{tab:table126}
+\end{table}</pre><img src="/mt-bootstrap-sample-ratio/006-sent-lengthdiff-count.png" alt="Sentence Bucket Analysis"> <br/><button onclick="showhide('006-sent-lengthdiff-count_latex')">Show/Hide LaTeX</button> <br/><pre id="006-sent-lengthdiff-count_latex" style="display:none">\begin{figure}[h]
+  \centering
+  \includegraphics{006-sent-lengthdiff-count.pdf}
+  \caption{Sentence Bucket Analysis}
+  \label{fig:006-sent-lengthdiff-count}
+\end{figure}</pre>
+<table border="1">
+<caption> bucket type: sentence-level BLEU, statistic type: count </caption><tr> <th> sentbleu </th>
+  <th> PBMT </th>
+  <th> NMT </th> </tr><tr> <th> <10.0 </th>
+  <td> 141 </td>
+  <td> 136 </td> </tr><tr> <th> [10.0,20.0) </th>
+  <td> 857 </td>
+  <td> 817 </td> </tr><tr> <th> [20.0,30.0) </th>
+  <td> 628 </td>
+  <td> 581 </td> </tr><tr> <th> [30.0,40.0) </th>
+  <td> 379 </td>
+  <td> 391 </td> </tr><tr> <th> [40.0,50.0) </th>
+  <td> 193 </td>
+  <td> 206 </td> </tr><tr> <th> [50.0,60.0) </th>
+  <td> 101 </td>
+  <td> 127 </td> </tr><tr> <th> [60.0,70.0) </th>
+  <td> 53 </td>
+  <td> 64 </td> </tr><tr> <th> [70.0,80.0) </th>
+  <td> 31 </td>
+  <td> 43 </td> </tr><tr> <th> [80.0,90.0) </th>
+  <td> 31 </td>
+  <td> 36 </td> </tr><tr> <th> >=90.0 </th>
+  <td> 31 </td>
+  <td> 44 </td> </tr>
+</table>
+ <br/><button onclick="showhide('127_latex')">Show/Hide LaTeX</button> <br/><pre id="127_latex" style="display:none">\begin{table}[t]
+  \centering
+  \begin{tabular}{c||cc}
+sentbleu & PBMT & NMT \\ \hline \hline
+\textless10.0 & 141 & 136 \\
+{[}10.0,20.0) & 857 & 817 \\
+{[}20.0,30.0) & 628 & 581 \\
+{[}30.0,40.0) & 379 & 391 \\
+{[}40.0,50.0) & 193 & 206 \\
+{[}50.0,60.0) & 101 & 127 \\
+{[}60.0,70.0) & 53 & 64 \\
+{[}70.0,80.0) & 31 & 43 \\
+{[}80.0,90.0) & 31 & 36 \\
+\textgreater=90.0 & 31 & 44 \\
+  \end{tabular}
+  \caption{Caption}
+  \label{tab:table127}
+\end{table}</pre><img src="/mt-bootstrap-sample-ratio/007-sent-sentbleu-count.png" alt="Sentence Bucket Analysis"> <br/><button onclick="showhide('007-sent-sentbleu-count_latex')">Show/Hide LaTeX</button> <br/><pre id="007-sent-sentbleu-count_latex" style="display:none">\begin{figure}[h]
+  \centering
+  \includegraphics{007-sent-sentbleu-count.pdf}
+  \caption{Sentence Bucket Analysis}
+  \label{fig:007-sent-sentbleu-count}
+\end{figure}</pre>
+<h2>Characteristic N-grams</h2>
+<p> min_ngram_length=1, max_ngram_length=4 </p><p> report_length=50, alpha=1.0, compare_type=match </p><table border="1">
+<caption> 50 n-grams where PBMT>NMT in match </caption><tr> <th> n-gram </th>
+  <th> match </th>
+  <th> PBMT </th>
+  <th> NMT </th> </tr><tr> <th> phantom </th>
+  <td> 0.9459 </td>
+  <td> 34 </td>
+  <td> 1 </td> </tr><tr> <th> Amy </th>
+  <td> 0.9091 </td>
+  <td> 9 </td>
+  <td> 0 </td> </tr><tr> <th> , who </th>
+  <td> 0.9000 </td>
+  <td> 8 </td>
+  <td> 0 </td> </tr><tr> <th> my mother </th>
+  <td> 0.8889 </td>
+  <td> 7 </td>
+  <td> 0 </td> </tr><tr> <th> something else happened </th>
+  <td> 0.8571 </td>
+  <td> 5 </td>
+  <td> 0 </td> </tr><tr> <th> my mother . </th>
+  <td> 0.8571 </td>
+  <td> 5 </td>
+  <td> 0 </td> </tr><tr> <th> else happened </th>
+  <td> 0.8571 </td>
+  <td> 5 </td>
+  <td> 0 </td> </tr><tr> <th> Avelile </th>
+  <td> 0.8571 </td>
+  <td> 5 </td>
+  <td> 0 </td> </tr><tr> <th> And so </th>
+  <td> 0.8571 </td>
+  <td> 5 </td>
+  <td> 0 </td> </tr><tr> <th> fusiform </th>
+  <td> 0.8333 </td>
+  <td> 4 </td>
+  <td> 0 </td> </tr><tr> <th> the phantom </th>
+  <td> 0.8333 </td>
+  <td> 4 </td>
+  <td> 0 </td> </tr><tr> <th> viewer </th>
+  <td> 0.8333 </td>
+  <td> 4 </td>
+  <td> 0 </td> </tr><tr> <th> mother . " " </th>
+  <td> 0.8333 </td>
+  <td> 4 </td>
+  <td> 0 </td> </tr><tr> <th> so on </th>
+  <td> 0.8333 </td>
+  <td> 4 </td>
+  <td> 0 </td> </tr><tr> <th> fine </th>
+  <td> 0.8333 </td>
+  <td> 4 </td>
+  <td> 0 </td> </tr><tr> <th> and so on </th>
+  <td> 0.8333 </td>
+  <td> 4 </td>
+  <td> 0 </td> </tr><tr> <th> Center </th>
+  <td> 0.8333 </td>
+  <td> 4 </td>
+  <td> 0 </td> </tr><tr> <th> centers </th>
+  <td> 0.8333 </td>
+  <td> 4 </td>
+  <td> 0 </td> </tr><tr> <th> mother . " </th>
+  <td> 0.8333 </td>
+  <td> 4 </td>
+  <td> 0 </td> </tr><tr> <th> my mother . " </th>
+  <td> 0.8333 </td>
+  <td> 4 </td>
+  <td> 0 </td> </tr><tr> <th> Oz </th>
+  <td> 0.8333 </td>
+  <td> 4 </td>
+  <td> 0 </td> </tr><tr> <th> file </th>
+  <td> 0.8333 </td>
+  <td> 4 </td>
+  <td> 0 </td> </tr><tr> <th> the fusiform </th>
+  <td> 0.8333 </td>
+  <td> 4 </td>
+  <td> 0 </td> </tr><tr> <th> rightness </th>
+  <td> 0.8333 </td>
+  <td> 4 </td>
+  <td> 0 </td> </tr><tr> <th> instead </th>
+  <td> 0.8182 </td>
+  <td> 8 </td>
+  <td> 1 </td> </tr><tr> <th> exchange </th>
+  <td> 0.8125 </td>
+  <td> 12 </td>
+  <td> 2 </td> </tr><tr> <th> pixels </th>
+  <td> 0.8000 </td>
+  <td> 3 </td>
+  <td> 0 </td> </tr><tr> <th> response </th>
+  <td> 0.8000 </td>
+  <td> 3 </td>
+  <td> 0 </td> </tr><tr> <th> excited </th>
+  <td> 0.8000 </td>
+  <td> 3 </td>
+  <td> 0 </td> </tr><tr> <th> Galton </th>
+  <td> 0.8000 </td>
+  <td> 3 </td>
+  <td> 0 </td> </tr><tr> <th> Baghdad </th>
+  <td> 0.8000 </td>
+  <td> 3 </td>
+  <td> 0 </td> </tr><tr> <th> WikiLeaks </th>
+  <td> 0.8000 </td>
+  <td> 3 </td>
+  <td> 0 </td> </tr><tr> <th> and so on . </th>
+  <td> 0.8000 </td>
+  <td> 3 </td>
+  <td> 0 </td> </tr><tr> <th> 10 billion pixels </th>
+  <td> 0.8000 </td>
+  <td> 3 </td>
+  <td> 0 </td> </tr><tr> <th> beautifully </th>
+  <td> 0.8000 </td>
+  <td> 3 </td>
+  <td> 0 </td> </tr><tr> <th> abuse of women </th>
+  <td> 0.8000 </td>
+  <td> 3 </td>
+  <td> 0 </td> </tr><tr> <th> found that </th>
+  <td> 0.8000 </td>
+  <td> 3 </td>
+  <td> 0 </td> </tr><tr> <th> lose the ability </th>
+  <td> 0.8000 </td>
+  <td> 3 </td>
+  <td> 0 </td> </tr><tr> <th> archive </th>
+  <td> 0.8000 </td>
+  <td> 3 </td>
+  <td> 0 </td> </tr><tr> <th> lose the ability to </th>
+  <td> 0.8000 </td>
+  <td> 3 </td>
+  <td> 0 </td> </tr><tr> <th> gyrus </th>
+  <td> 0.8000 </td>
+  <td> 3 </td>
+  <td> 0 </td> </tr><tr> <th> fishermen </th>
+  <td> 0.8000 </td>
+  <td> 3 </td>
+  <td> 0 </td> </tr><tr> <th> exactly like </th>
+  <td> 0.8000 </td>
+  <td> 3 </td>
+  <td> 0 </td> </tr><tr> <th> address </th>
+  <td> 0.8000 </td>
+  <td> 3 </td>
+  <td> 0 </td> </tr><tr> <th> stronger </th>
+  <td> 0.8000 </td>
+  <td> 3 </td>
+  <td> 0 </td> </tr><tr> <th> the Bible </th>
+  <td> 0.8000 </td>
+  <td> 3 </td>
+  <td> 0 </td> </tr><tr> <th> 46664 </th>
+  <td> 0.8000 </td>
+  <td> 3 </td>
+  <td> 0 </td> </tr><tr> <th> Beth </th>
+  <td> 0.8000 </td>
+  <td> 3 </td>
+  <td> 0 </td> </tr><tr> <th> fun </th>
+  <td> 0.8000 </td>
+  <td> 3 </td>
+  <td> 0 </td> </tr><tr> <th> . And </th>
+  <td> 0.8000 </td>
+  <td> 3 </td>
+  <td> 0 </td> </tr>
+</table>
+ <br/><button onclick="showhide('128_latex')">Show/Hide LaTeX</button> <br/><pre id="128_latex" style="display:none">\begin{table}[t]
+  \centering
+  \begin{tabular}{c||ccc}
+n-gram & match & PBMT & NMT \\ \hline \hline
+phantom & 0.9459 & 34 & 1 \\
+Amy & 0.9091 & 9 & 0 \\
+, who & 0.9000 & 8 & 0 \\
+my mother & 0.8889 & 7 & 0 \\
+something else happened & 0.8571 & 5 & 0 \\
+my mother . & 0.8571 & 5 & 0 \\
+else happened & 0.8571 & 5 & 0 \\
+Avelile & 0.8571 & 5 & 0 \\
+And so & 0.8571 & 5 & 0 \\
+fusiform & 0.8333 & 4 & 0 \\
+the phantom & 0.8333 & 4 & 0 \\
+viewer & 0.8333 & 4 & 0 \\
+mother . " " & 0.8333 & 4 & 0 \\
+so on & 0.8333 & 4 & 0 \\
+fine & 0.8333 & 4 & 0 \\
+and so on & 0.8333 & 4 & 0 \\
+Center & 0.8333 & 4 & 0 \\
+centers & 0.8333 & 4 & 0 \\
+mother . " & 0.8333 & 4 & 0 \\
+my mother . " & 0.8333 & 4 & 0 \\
+Oz & 0.8333 & 4 & 0 \\
+file & 0.8333 & 4 & 0 \\
+the fusiform & 0.8333 & 4 & 0 \\
+rightness & 0.8333 & 4 & 0 \\
+instead & 0.8182 & 8 & 1 \\
+exchange & 0.8125 & 12 & 2 \\
+pixels & 0.8000 & 3 & 0 \\
+response & 0.8000 & 3 & 0 \\
+excited & 0.8000 & 3 & 0 \\
+Galton & 0.8000 & 3 & 0 \\
+Baghdad & 0.8000 & 3 & 0 \\
+WikiLeaks & 0.8000 & 3 & 0 \\
+and so on . & 0.8000 & 3 & 0 \\
+10 billion pixels & 0.8000 & 3 & 0 \\
+beautifully & 0.8000 & 3 & 0 \\
+abuse of women & 0.8000 & 3 & 0 \\
+found that & 0.8000 & 3 & 0 \\
+lose the ability & 0.8000 & 3 & 0 \\
+archive & 0.8000 & 3 & 0 \\
+lose the ability to & 0.8000 & 3 & 0 \\
+gyrus & 0.8000 & 3 & 0 \\
+fishermen & 0.8000 & 3 & 0 \\
+exactly like & 0.8000 & 3 & 0 \\
+address & 0.8000 & 3 & 0 \\
+stronger & 0.8000 & 3 & 0 \\
+the Bible & 0.8000 & 3 & 0 \\
+46664 & 0.8000 & 3 & 0 \\
+Beth & 0.8000 & 3 & 0 \\
+fun & 0.8000 & 3 & 0 \\
+. And & 0.8000 & 3 & 0 \\
+  \end{tabular}
+  \caption{Caption}
+  \label{tab:table128}
+\end{table}</pre><table border="1">
+<caption> 50 n-grams where NMT>PBMT in match </caption><tr> <th> n-gram </th>
+  <th> match </th>
+  <th> PBMT </th>
+  <th> NMT </th> </tr><tr> <th> going to show you </th>
+  <td> 0.1250 </td>
+  <td> 0 </td>
+  <td> 6 </td> </tr><tr> <th> going to show </th>
+  <td> 0.1250 </td>
+  <td> 0 </td>
+  <td> 6 </td> </tr><tr> <th> 'm going to show </th>
+  <td> 0.1429 </td>
+  <td> 0 </td>
+  <td> 5 </td> </tr><tr> <th> 't even </th>
+  <td> 0.1429 </td>
+  <td> 0 </td>
+  <td> 5 </td> </tr><tr> <th> hemisphere </th>
+  <td> 0.1429 </td>
+  <td> 0 </td>
+  <td> 5 </td> </tr><tr> <th> , because the </th>
+  <td> 0.1429 </td>
+  <td> 0 </td>
+  <td> 5 </td> </tr><tr> <th> Is </th>
+  <td> 0.1429 </td>
+  <td> 0 </td>
+  <td> 5 </td> </tr><tr> <th> Is it </th>
+  <td> 0.1429 </td>
+  <td> 0 </td>
+  <td> 5 </td> </tr><tr> <th> process of </th>
+  <td> 0.1667 </td>
+  <td> 0 </td>
+  <td> 4 </td> </tr><tr> <th> yet </th>
+  <td> 0.1667 </td>
+  <td> 0 </td>
+  <td> 4 </td> </tr><tr> <th> the presence of </th>
+  <td> 0.1667 </td>
+  <td> 0 </td>
+  <td> 4 </td> </tr><tr> <th> presence of </th>
+  <td> 0.1667 </td>
+  <td> 0 </td>
+  <td> 4 </td> </tr><tr> <th> the present </th>
+  <td> 0.1667 </td>
+  <td> 0 </td>
+  <td> 4 </td> </tr><tr> <th> the process </th>
+  <td> 0.1667 </td>
+  <td> 0 </td>
+  <td> 4 </td> </tr><tr> <th> the light </th>
+  <td> 0.1667 </td>
+  <td> 0 </td>
+  <td> 4 </td> </tr><tr> <th> years old </th>
+  <td> 0.1667 </td>
+  <td> 0 </td>
+  <td> 4 </td> </tr><tr> <th> left hemisphere </th>
+  <td> 0.1667 </td>
+  <td> 0 </td>
+  <td> 4 </td> </tr><tr> <th> : Okay , </th>
+  <td> 0.1667 </td>
+  <td> 0 </td>
+  <td> 4 </td> </tr><tr> <th> the camera </th>
+  <td> 0.1667 </td>
+  <td> 0 </td>
+  <td> 4 </td> </tr><tr> <th> : Okay </th>
+  <td> 0.1667 </td>
+  <td> 0 </td>
+  <td> 4 </td> </tr><tr> <th> how do </th>
+  <td> 0.1818 </td>
+  <td> 1 </td>
+  <td> 8 </td> </tr><tr> <th> with a </th>
+  <td> 0.1818 </td>
+  <td> 1 </td>
+  <td> 8 </td> </tr><tr> <th> it doesn </th>
+  <td> 0.2000 </td>
+  <td> 0 </td>
+  <td> 3 </td> </tr><tr> <th> core of </th>
+  <td> 0.2000 </td>
+  <td> 0 </td>
+  <td> 3 </td> </tr><tr> <th> don 't have to </th>
+  <td> 0.2000 </td>
+  <td> 0 </td>
+  <td> 3 </td> </tr><tr> <th> act </th>
+  <td> 0.2000 </td>
+  <td> 0 </td>
+  <td> 3 </td> </tr><tr> <th> Everything </th>
+  <td> 0.2000 </td>
+  <td> 0 </td>
+  <td> 3 </td> </tr><tr> <th> the surgeon </th>
+  <td> 0.2000 </td>
+  <td> 0 </td>
+  <td> 3 </td> </tr><tr> <th> babies are </th>
+  <td> 0.2000 </td>
+  <td> 0 </td>
+  <td> 3 </td> </tr><tr> <th> lots </th>
+  <td> 0.2000 </td>
+  <td> 0 </td>
+  <td> 3 </td> </tr><tr> <th> he was </th>
+  <td> 0.2000 </td>
+  <td> 0 </td>
+  <td> 3 </td> </tr><tr> <th> not a </th>
+  <td> 0.2000 </td>
+  <td> 0 </td>
+  <td> 3 </td> </tr><tr> <th> told </th>
+  <td> 0.2000 </td>
+  <td> 0 </td>
+  <td> 3 </td> </tr><tr> <th> AG : Okay , </th>
+  <td> 0.2000 </td>
+  <td> 0 </td>
+  <td> 3 </td> </tr><tr> <th> don 't even </th>
+  <td> 0.2000 </td>
+  <td> 0 </td>
+  <td> 3 </td> </tr><tr> <th> , all the </th>
+  <td> 0.2000 </td>
+  <td> 0 </td>
+  <td> 3 </td> </tr><tr> <th> a computer mouse </th>
+  <td> 0.2000 </td>
+  <td> 0 </td>
+  <td> 3 </td> </tr><tr> <th> a very early </th>
+  <td> 0.2000 </td>
+  <td> 0 </td>
+  <td> 3 </td> </tr><tr> <th> a computer </th>
+  <td> 0.2000 </td>
+  <td> 0 </td>
+  <td> 3 </td> </tr><tr> <th> I was a </th>
+  <td> 0.2000 </td>
+  <td> 0 </td>
+  <td> 3 </td> </tr><tr> <th> it doesn 't </th>
+  <td> 0.2000 </td>
+  <td> 0 </td>
+  <td> 3 </td> </tr><tr> <th> to show you </th>
+  <td> 0.2000 </td>
+  <td> 1 </td>
+  <td> 7 </td> </tr><tr> <th> how do you </th>
+  <td> 0.2000 </td>
+  <td> 0 </td>
+  <td> 3 </td> </tr><tr> <th> little bit </th>
+  <td> 0.2000 </td>
+  <td> 0 </td>
+  <td> 3 </td> </tr><tr> <th> if they </th>
+  <td> 0.2000 </td>
+  <td> 0 </td>
+  <td> 3 </td> </tr><tr> <th> what 's going </th>
+  <td> 0.2000 </td>
+  <td> 0 </td>
+  <td> 3 </td> </tr><tr> <th> death penalty </th>
+  <td> 0.2000 </td>
+  <td> 0 </td>
+  <td> 3 </td> </tr><tr> <th> size of </th>
+  <td> 0.2000 </td>
+  <td> 0 </td>
+  <td> 3 </td> </tr><tr> <th> AG : Okay </th>
+  <td> 0.2000 </td>
+  <td> 0 </td>
+  <td> 3 </td> </tr><tr> <th> , he </th>
+  <td> 0.2000 </td>
+  <td> 0 </td>
+  <td> 3 </td> </tr>
+</table>
+ <br/><button onclick="showhide('129_latex')">Show/Hide LaTeX</button> <br/><pre id="129_latex" style="display:none">\begin{table}[t]
+  \centering
+  \begin{tabular}{c||ccc}
+n-gram & match & PBMT & NMT \\ \hline \hline
+going to show you & 0.1250 & 0 & 6 \\
+going to show & 0.1250 & 0 & 6 \\
+'m going to show & 0.1429 & 0 & 5 \\
+'t even & 0.1429 & 0 & 5 \\
+hemisphere & 0.1429 & 0 & 5 \\
+, because the & 0.1429 & 0 & 5 \\
+Is & 0.1429 & 0 & 5 \\
+Is it & 0.1429 & 0 & 5 \\
+process of & 0.1667 & 0 & 4 \\
+yet & 0.1667 & 0 & 4 \\
+the presence of & 0.1667 & 0 & 4 \\
+presence of & 0.1667 & 0 & 4 \\
+the present & 0.1667 & 0 & 4 \\
+the process & 0.1667 & 0 & 4 \\
+the light & 0.1667 & 0 & 4 \\
+years old & 0.1667 & 0 & 4 \\
+left hemisphere & 0.1667 & 0 & 4 \\
+: Okay , & 0.1667 & 0 & 4 \\
+the camera & 0.1667 & 0 & 4 \\
+: Okay & 0.1667 & 0 & 4 \\
+how do & 0.1818 & 1 & 8 \\
+with a & 0.1818 & 1 & 8 \\
+it doesn & 0.2000 & 0 & 3 \\
+core of & 0.2000 & 0 & 3 \\
+don 't have to & 0.2000 & 0 & 3 \\
+act & 0.2000 & 0 & 3 \\
+Everything & 0.2000 & 0 & 3 \\
+the surgeon & 0.2000 & 0 & 3 \\
+babies are & 0.2000 & 0 & 3 \\
+lots & 0.2000 & 0 & 3 \\
+he was & 0.2000 & 0 & 3 \\
+not a & 0.2000 & 0 & 3 \\
+told & 0.2000 & 0 & 3 \\
+AG : Okay , & 0.2000 & 0 & 3 \\
+don 't even & 0.2000 & 0 & 3 \\
+, all the & 0.2000 & 0 & 3 \\
+a computer mouse & 0.2000 & 0 & 3 \\
+a very early & 0.2000 & 0 & 3 \\
+a computer & 0.2000 & 0 & 3 \\
+I was a & 0.2000 & 0 & 3 \\
+it doesn 't & 0.2000 & 0 & 3 \\
+to show you & 0.2000 & 1 & 7 \\
+how do you & 0.2000 & 0 & 3 \\
+little bit & 0.2000 & 0 & 3 \\
+if they & 0.2000 & 0 & 3 \\
+what 's going & 0.2000 & 0 & 3 \\
+death penalty & 0.2000 & 0 & 3 \\
+size of & 0.2000 & 0 & 3 \\
+AG : Okay & 0.2000 & 0 & 3 \\
+, he & 0.2000 & 0 & 3 \\
+  \end{tabular}
+  \caption{Caption}
+  \label{tab:table129}
+\end{table}</pre>
+<h2>Sentence Examples</h2>
+<h4> 10 sentences where PBMT>NMT at sentence-level BLEU </h4><table border="1">
+<tr> <th>  </th>
+  <th> Output </th>
+  <th> sentbleu </th> </tr><tr> <th> Ref </th>
+  <td> That 's exciting in itself . </td>
+  <td>  </td> </tr><tr> <th> PBMT </th>
+  <td> That 's exciting in itself . </td>
+  <td> 100.0000 </td> </tr><tr> <th> NMT </th>
+  <td> This is a thrill of self . </td>
+  <td> 16.1499 </td> </tr>
+</table>
+ <br/><button onclick="showhide('130_latex')">Show/Hide LaTeX</button> <br/><pre id="130_latex" style="display:none">\begin{table}[t]
+  \centering
+  \begin{tabular}{c||cc}
+ & Output & sentbleu \\ \hline \hline
+Ref & That 's exciting in itself . &  \\
+PBMT & That 's exciting in itself . & 100.0000 \\
+NMT & This is a thrill of self . & 16.1499 \\
+  \end{tabular}
+  \caption{Caption}
+  \label{tab:table130}
+\end{table}</pre><table border="1">
+<tr> <th>  </th>
+  <th> Output </th>
+  <th> sentbleu </th> </tr><tr> <th> Ref </th>
+  <td> And they lived together happily ever after . </td>
+  <td>  </td> </tr><tr> <th> PBMT </th>
+  <td> And they lived together happily ever after . </td>
+  <td> 100.0000 </td> </tr><tr> <th> NMT </th>
+  <td> And he lived with happily to death . </td>
+  <td> 19.6407 </td> </tr>
+</table>
+ <br/><button onclick="showhide('131_latex')">Show/Hide LaTeX</button> <br/><pre id="131_latex" style="display:none">\begin{table}[t]
+  \centering
+  \begin{tabular}{c||cc}
+ & Output & sentbleu \\ \hline \hline
+Ref & And they lived together happily ever after . &  \\
+PBMT & And they lived together happily ever after . & 100.0000 \\
+NMT & And he lived with happily to death . & 19.6407 \\
+  \end{tabular}
+  \caption{Caption}
+  \label{tab:table131}
+\end{table}</pre><table border="1">
+<tr> <th>  </th>
+  <th> Output </th>
+  <th> sentbleu </th> </tr><tr> <th> Ref </th>
+  <td> Beth Israel 's in Boston . </td>
+  <td>  </td> </tr><tr> <th> PBMT </th>
+  <td> Beth Israel 's in Boston . </td>
+  <td> 100.0000 </td> </tr><tr> <th> NMT </th>
+  <td> Beat Isaill is in Boston . </td>
+  <td> 39.7635 </td> </tr>
+</table>
+ <br/><button onclick="showhide('132_latex')">Show/Hide LaTeX</button> <br/><pre id="132_latex" style="display:none">\begin{table}[t]
+  \centering
+  \begin{tabular}{c||cc}
+ & Output & sentbleu \\ \hline \hline
+Ref & Beth Israel 's in Boston . &  \\
+PBMT & Beth Israel 's in Boston . & 100.0000 \\
+NMT & Beat Isaill is in Boston . & 39.7635 \\
+  \end{tabular}
+  \caption{Caption}
+  \label{tab:table132}
+\end{table}</pre><table border="1">
+<tr> <th>  </th>
+  <th> Output </th>
+  <th> sentbleu </th> </tr><tr> <th> Ref </th>
+  <td> ( Applause ) Last question , Julian . </td>
+  <td>  </td> </tr><tr> <th> PBMT </th>
+  <td> ( Applause ) Last question , Julian . </td>
+  <td> 100.0000 </td> </tr><tr> <th> NMT </th>
+  <td> ( Applause ) The last question , Julian . Julan . </td>
+  <td> 41.9110 </td> </tr>
+</table>
+ <br/><button onclick="showhide('133_latex')">Show/Hide LaTeX</button> <br/><pre id="133_latex" style="display:none">\begin{table}[t]
+  \centering
+  \begin{tabular}{c||cc}
+ & Output & sentbleu \\ \hline \hline
+Ref & ( Applause ) Last question , Julian . &  \\
+PBMT & ( Applause ) Last question , Julian . & 100.0000 \\
+NMT & ( Applause ) The last question , Julian . Julan . & 41.9110 \\
+  \end{tabular}
+  \caption{Caption}
+  \label{tab:table133}
+\end{table}</pre><table border="1">
+<tr> <th>  </th>
+  <th> Output </th>
+  <th> sentbleu </th> </tr><tr> <th> Ref </th>
+  <td> We realized that even rich kids from the suburbs really want DryBath . ( Laughter ) At least once a week . </td>
+  <td>  </td> </tr><tr> <th> PBMT </th>
+  <td> And we found that even rich kids a suburbs really want DryBath . ( Laughter ) At least once a week . </td>
+  <td> 73.6064 </td> </tr><tr> <th> NMT </th>
+  <td> We 've learned that the rich kids have actually wanted DryBothth , ( Laughter ) at the time for a week . </td>
+  <td> 17.6662 </td> </tr>
+</table>
+ <br/><button onclick="showhide('134_latex')">Show/Hide LaTeX</button> <br/><pre id="134_latex" style="display:none">\begin{table}[t]
+  \centering
+  \begin{tabular}{c||cc}
+ & Output & sentbleu \\ \hline \hline
+Ref & We realized that even rich kids from the suburbs really want DryBath . ( Laughter ) At least once a week . &  \\
+PBMT & And we found that even rich kids a suburbs really want DryBath . ( Laughter ) At least once a week . & 73.6064 \\
+NMT & We 've learned that the rich kids have actually wanted DryBothth , ( Laughter ) at the time for a week . & 17.6662 \\
+  \end{tabular}
+  \caption{Caption}
+  \label{tab:table134}
+\end{table}</pre><table border="1">
+<tr> <th>  </th>
+  <th> Output </th>
+  <th> sentbleu </th> </tr><tr> <th> Ref </th>
+  <td> JA : I 'm not sure about the incident . </td>
+  <td>  </td> </tr><tr> <th> PBMT </th>
+  <td> JA : I 'm not sure about the incident . </td>
+  <td> 100.0000 </td> </tr><tr> <th> NMT </th>
+  <td> J : I 'm not sure of you . </td>
+  <td> 47.4955 </td> </tr>
+</table>
+ <br/><button onclick="showhide('135_latex')">Show/Hide LaTeX</button> <br/><pre id="135_latex" style="display:none">\begin{table}[t]
+  \centering
+  \begin{tabular}{c||cc}
+ & Output & sentbleu \\ \hline \hline
+Ref & JA : I 'm not sure about the incident . &  \\
+PBMT & JA : I 'm not sure about the incident . & 100.0000 \\
+NMT & J : I 'm not sure of you . & 47.4955 \\
+  \end{tabular}
+  \caption{Caption}
+  \label{tab:table135}
+\end{table}</pre><table border="1">
+<tr> <th>  </th>
+  <th> Output </th>
+  <th> sentbleu </th> </tr><tr> <th> Ref </th>
+  <td> This was described beautifully in a book in 2006 by Michael Porter and Elizabeth Teisberg . </td>
+  <td>  </td> </tr><tr> <th> PBMT </th>
+  <td> This was described beautifully in 2006 in a book that wrote Michael Porter and Elizabeth Teisberg . </td>
+  <td> 62.4209 </td> </tr><tr> <th> NMT </th>
+  <td> This was originally gorgeous in 2006 in 2006 in 2006 , and they wrote Michael Porrter and Edzabet Tode . </td>
+  <td> 11.5088 </td> </tr>
+</table>
+ <br/><button onclick="showhide('136_latex')">Show/Hide LaTeX</button> <br/><pre id="136_latex" style="display:none">\begin{table}[t]
+  \centering
+  \begin{tabular}{c||cc}
+ & Output & sentbleu \\ \hline \hline
+Ref & This was described beautifully in a book in 2006 by Michael Porter and Elizabeth Teisberg . &  \\
+PBMT & This was described beautifully in 2006 in a book that wrote Michael Porter and Elizabeth Teisberg . & 62.4209 \\
+NMT & This was originally gorgeous in 2006 in 2006 in 2006 , and they wrote Michael Porrter and Edzabet Tode . & 11.5088 \\
+  \end{tabular}
+  \caption{Caption}
+  \label{tab:table136}
+\end{table}</pre><table border="1">
+<tr> <th>  </th>
+  <th> Output </th>
+  <th> sentbleu </th> </tr><tr> <th> Ref </th>
+  <td> Why is that ? </td>
+  <td>  </td> </tr><tr> <th> PBMT </th>
+  <td> Why is that ? </td>
+  <td> 100.0000 </td> </tr><tr> <th> NMT </th>
+  <td> Why is this ? </td>
+  <td> 50.0000 </td> </tr>
+</table>
+ <br/><button onclick="showhide('137_latex')">Show/Hide LaTeX</button> <br/><pre id="137_latex" style="display:none">\begin{table}[t]
+  \centering
+  \begin{tabular}{c||cc}
+ & Output & sentbleu \\ \hline \hline
+Ref & Why is that ? &  \\
+PBMT & Why is that ? & 100.0000 \\
+NMT & Why is this ? & 50.0000 \\
+  \end{tabular}
+  \caption{Caption}
+  \label{tab:table137}
+\end{table}</pre><table border="1">
+<tr> <th>  </th>
+  <th> Output </th>
+  <th> sentbleu </th> </tr><tr> <th> Ref </th>
+  <td> I don 't literally mean 24 hours , seven days a week . </td>
+  <td>  </td> </tr><tr> <th> PBMT </th>
+  <td> I don 't mean literally 24 hours , seven days a week . </td>
+  <td> 72.7245 </td> </tr><tr> <th> NMT </th>
+  <td> I don 't mean literally 24 hours in the week . </td>
+  <td> 25.1386 </td> </tr>
+</table>
+ <br/><button onclick="showhide('138_latex')">Show/Hide LaTeX</button> <br/><pre id="138_latex" style="display:none">\begin{table}[t]
+  \centering
+  \begin{tabular}{c||cc}
+ & Output & sentbleu \\ \hline \hline
+Ref & I don 't literally mean 24 hours , seven days a week . &  \\
+PBMT & I don 't mean literally 24 hours , seven days a week . & 72.7245 \\
+NMT & I don 't mean literally 24 hours in the week . & 25.1386 \\
+  \end{tabular}
+  \caption{Caption}
+  \label{tab:table138}
+\end{table}</pre><table border="1">
+<tr> <th>  </th>
+  <th> Output </th>
+  <th> sentbleu </th> </tr><tr> <th> Ref </th>
+  <td> The differences were dramatic . </td>
+  <td>  </td> </tr><tr> <th> PBMT </th>
+  <td> The differences were dramatic . </td>
+  <td> 100.0000 </td> </tr><tr> <th> NMT </th>
+  <td> The variations were dramatic . </td>
+  <td> 53.1830 </td> </tr>
+</table>
+ <br/><button onclick="showhide('139_latex')">Show/Hide LaTeX</button> <br/><pre id="139_latex" style="display:none">\begin{table}[t]
+  \centering
+  \begin{tabular}{c||cc}
+ & Output & sentbleu \\ \hline \hline
+Ref & The differences were dramatic . &  \\
+PBMT & The differences were dramatic . & 100.0000 \\
+NMT & The variations were dramatic . & 53.1830 \\
+  \end{tabular}
+  \caption{Caption}
+  \label{tab:table139}
+\end{table}</pre><h4> 10 sentences where NMT>PBMT at sentence-level BLEU </h4><table border="1">
+<tr> <th>  </th>
+  <th> Output </th>
+  <th> sentbleu </th> </tr><tr> <th> Ref </th>
+  <td> Tiny tweaks can lead to big changes . </td>
+  <td>  </td> </tr><tr> <th> PBMT </th>
+  <td> Now , this idea of marginal raisestas can lead to a big change to happen . </td>
+  <td> 15.3697 </td> </tr><tr> <th> NMT </th>
+  <td> Facferences can lead to big changes . </td>
+  <td> 72.5207 </td> </tr>
+</table>
+ <br/><button onclick="showhide('140_latex')">Show/Hide LaTeX</button> <br/><pre id="140_latex" style="display:none">\begin{table}[t]
+  \centering
+  \begin{tabular}{c||cc}
+ & Output & sentbleu \\ \hline \hline
+Ref & Tiny tweaks can lead to big changes . &  \\
+PBMT & Now , this idea of marginal raisestas can lead to a big change to happen . & 15.3697 \\
+NMT & Facferences can lead to big changes . & 72.5207 \\
+  \end{tabular}
+  \caption{Caption}
+  \label{tab:table140}
+\end{table}</pre><table border="1">
+<tr> <th>  </th>
+  <th> Output </th>
+  <th> sentbleu </th> </tr><tr> <th> Ref </th>
+  <td> So here 's a video . </td>
+  <td>  </td> </tr><tr> <th> PBMT </th>
+  <td> So here 's the video . " </td>
+  <td> 40.6149 </td> </tr><tr> <th> NMT </th>
+  <td> So here 's a video . </td>
+  <td> 100.0000 </td> </tr>
+</table>
+ <br/><button onclick="showhide('141_latex')">Show/Hide LaTeX</button> <br/><pre id="141_latex" style="display:none">\begin{table}[t]
+  \centering
+  \begin{tabular}{c||cc}
+ & Output & sentbleu \\ \hline \hline
+Ref & So here 's a video . &  \\
+PBMT & So here 's the video . " & 40.6149 \\
+NMT & So here 's a video . & 100.0000 \\
+  \end{tabular}
+  \caption{Caption}
+  \label{tab:table141}
+\end{table}</pre><table border="1">
+<tr> <th>  </th>
+  <th> Output </th>
+  <th> sentbleu </th> </tr><tr> <th> Ref </th>
+  <td> It 's not the numbers . </td>
+  <td>  </td> </tr><tr> <th> PBMT </th>
+  <td> It 's not about those numbers . </td>
+  <td> 40.6149 </td> </tr><tr> <th> NMT </th>
+  <td> It 's not the numbers . </td>
+  <td> 100.0000 </td> </tr>
+</table>
+ <br/><button onclick="showhide('142_latex')">Show/Hide LaTeX</button> <br/><pre id="142_latex" style="display:none">\begin{table}[t]
+  \centering
+  \begin{tabular}{c||cc}
+ & Output & sentbleu \\ \hline \hline
+Ref & It 's not the numbers . &  \\
+PBMT & It 's not about those numbers . & 40.6149 \\
+NMT & It 's not the numbers . & 100.0000 \\
+  \end{tabular}
+  \caption{Caption}
+  \label{tab:table142}
+\end{table}</pre><table border="1">
+<tr> <th>  </th>
+  <th> Output </th>
+  <th> sentbleu </th> </tr><tr> <th> Ref </th>
+  <td> So here I 'm going to show you two tandem clips . </td>
+  <td>  </td> </tr><tr> <th> PBMT </th>
+  <td> Here you 're going to two footage . </td>
+  <td> 14.9794 </td> </tr><tr> <th> NMT </th>
+  <td> So here I 'm going to show you two footage . </td>
+  <td> 75.3129 </td> </tr>
+</table>
+ <br/><button onclick="showhide('143_latex')">Show/Hide LaTeX</button> <br/><pre id="143_latex" style="display:none">\begin{table}[t]
+  \centering
+  \begin{tabular}{c||cc}
+ & Output & sentbleu \\ \hline \hline
+Ref & So here I 'm going to show you two tandem clips . &  \\
+PBMT & Here you 're going to two footage . & 14.9794 \\
+NMT & So here I 'm going to show you two footage . & 75.3129 \\
+  \end{tabular}
+  \caption{Caption}
+  \label{tab:table143}
+\end{table}</pre><table border="1">
+<tr> <th>  </th>
+  <th> Output </th>
+  <th> sentbleu </th> </tr><tr> <th> Ref </th>
+  <td> ( Applause ) That 's true . </td>
+  <td>  </td> </tr><tr> <th> PBMT </th>
+  <td> ( Applause ) It 's so . </td>
+  <td> 37.7964 </td> </tr><tr> <th> NMT </th>
+  <td> ( Applause ) That 's true . </td>
+  <td> 100.0000 </td> </tr>
+</table>
+ <br/><button onclick="showhide('144_latex')">Show/Hide LaTeX</button> <br/><pre id="144_latex" style="display:none">\begin{table}[t]
+  \centering
+  \begin{tabular}{c||cc}
+ & Output & sentbleu \\ \hline \hline
+Ref & ( Applause ) That 's true . &  \\
+PBMT & ( Applause ) It 's so . & 37.7964 \\
+NMT & ( Applause ) That 's true . & 100.0000 \\
+  \end{tabular}
+  \caption{Caption}
+  \label{tab:table144}
+\end{table}</pre><table border="1">
+<tr> <th>  </th>
+  <th> Output </th>
+  <th> sentbleu </th> </tr><tr> <th> Ref </th>
+  <td> What is this ? </td>
+  <td>  </td> </tr><tr> <th> PBMT </th>
+  <td> " What is that ? </td>
+  <td> 37.6060 </td> </tr><tr> <th> NMT </th>
+  <td> What is this ? </td>
+  <td> 100.0000 </td> </tr>
+</table>
+ <br/><button onclick="showhide('145_latex')">Show/Hide LaTeX</button> <br/><pre id="145_latex" style="display:none">\begin{table}[t]
+  \centering
+  \begin{tabular}{c||cc}
+ & Output & sentbleu \\ \hline \hline
+Ref & What is this ? &  \\
+PBMT & " What is that ? & 37.6060 \\
+NMT & What is this ? & 100.0000 \\
+  \end{tabular}
+  \caption{Caption}
+  \label{tab:table145}
+\end{table}</pre><table border="1">
+<tr> <th>  </th>
+  <th> Output </th>
+  <th> sentbleu </th> </tr><tr> <th> Ref </th>
+  <td> And what I 'm talking about is this . </td>
+  <td>  </td> </tr><tr> <th> PBMT </th>
+  <td> And that 's what I 'm saying is this . </td>
+  <td> 34.7508 </td> </tr><tr> <th> NMT </th>
+  <td> And what I 'm talking about is this . </td>
+  <td> 100.0000 </td> </tr>
+</table>
+ <br/><button onclick="showhide('146_latex')">Show/Hide LaTeX</button> <br/><pre id="146_latex" style="display:none">\begin{table}[t]
+  \centering
+  \begin{tabular}{c||cc}
+ & Output & sentbleu \\ \hline \hline
+Ref & And what I 'm talking about is this . &  \\
+PBMT & And that 's what I 'm saying is this . & 34.7508 \\
+NMT & And what I 'm talking about is this . & 100.0000 \\
+  \end{tabular}
+  \caption{Caption}
+  \label{tab:table146}
+\end{table}</pre><table border="1">
+<tr> <th>  </th>
+  <th> Output </th>
+  <th> sentbleu </th> </tr><tr> <th> Ref </th>
+  <td> Light is good . </td>
+  <td>  </td> </tr><tr> <th> PBMT </th>
+  <td> The light 's good . </td>
+  <td> 33.9809 </td> </tr><tr> <th> NMT </th>
+  <td> Light is good . </td>
+  <td> 100.0000 </td> </tr>
+</table>
+ <br/><button onclick="showhide('147_latex')">Show/Hide LaTeX</button> <br/><pre id="147_latex" style="display:none">\begin{table}[t]
+  \centering
+  \begin{tabular}{c||cc}
+ & Output & sentbleu \\ \hline \hline
+Ref & Light is good . &  \\
+PBMT & The light 's good . & 33.9809 \\
+NMT & Light is good . & 100.0000 \\
+  \end{tabular}
+  \caption{Caption}
+  \label{tab:table147}
+\end{table}</pre><table border="1">
+<tr> <th>  </th>
+  <th> Output </th>
+  <th> sentbleu </th> </tr><tr> <th> Ref </th>
+  <td> They 're just learning how to count . </td>
+  <td>  </td> </tr><tr> <th> PBMT </th>
+  <td> Meanwhile just teach to count . </td>
+  <td> 30.6165 </td> </tr><tr> <th> NMT </th>
+  <td> They 're just learning how to count . </td>
+  <td> 100.0000 </td> </tr>
+</table>
+ <br/><button onclick="showhide('148_latex')">Show/Hide LaTeX</button> <br/><pre id="148_latex" style="display:none">\begin{table}[t]
+  \centering
+  \begin{tabular}{c||cc}
+ & Output & sentbleu \\ \hline \hline
+Ref & They 're just learning how to count . &  \\
+PBMT & Meanwhile just teach to count . & 30.6165 \\
+NMT & They 're just learning how to count . & 100.0000 \\
+  \end{tabular}
+  \caption{Caption}
+  \label{tab:table148}
+\end{table}</pre><table border="1">
+<tr> <th>  </th>
+  <th> Output </th>
+  <th> sentbleu </th> </tr><tr> <th> Ref </th>
+  <td> Boy : That 's why . </td>
+  <td>  </td> </tr><tr> <th> PBMT </th>
+  <td> Boy : So . </td>
+  <td> 30.3265 </td> </tr><tr> <th> NMT </th>
+  <td> Boy : That 's why . </td>
+  <td> 100.0000 </td> </tr>
+</table>
+ <br/><button onclick="showhide('149_latex')">Show/Hide LaTeX</button> <br/><pre id="149_latex" style="display:none">\begin{table}[t]
+  \centering
+  \begin{tabular}{c||cc}
+ & Output & sentbleu \\ \hline \hline
+Ref & Boy : That 's why . &  \\
+PBMT & Boy : So . & 30.3265 \\
+NMT & Boy : That 's why . & 100.0000 \\
+  \end{tabular}
+  \caption{Caption}
+  \label{tab:table149}
+\end{table}</pre> 
+</body>
+</html>

@@ -1,0 +1,253 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "compare-mt 0.2.10 resamples half the sentences (sample_ratio 0.5) in each paired bootstrap sample by default.",
+   "display_values": [
+    "0.2.10",
+    "0.5"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "On lines 1,001 to 2,445 of the released PBMT and NMT Slovak-English outputs (1,445 sentences), the 95 percent BLEU interval at ratio 0.5 was 1.403 times as wide as at ratio 1.0, the mean over 4 of 4 seeds with 1,000 samples per ratio per seed.",
+   "display_values": [
+    "1,001",
+    "2,445",
+    "1,445",
+    "95",
+    "0.5",
+    "1.403",
+    "1.0",
+    "4",
+    "1,000"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The 95 percent interval on that mean is [1.2996, 1.5060].",
+   "display_values": [
+    "95",
+    "1.2996",
+    "1.5060"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "The four seed ratios were 1.465, 1.406, 1.313 and 1.429.",
+   "display_values": [
+    "1.465",
+    "1.406",
+    "1.313",
+    "1.429"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "By the rule fixed before the run, this is inconclusive: the lower bound (1.2996) falls 0.0004 below 1.30 and the half-width, 0.103, is about twice the 0.05 precision floor.",
+   "display_values": [
+    "1.2996",
+    "0.0004",
+    "1.30",
+    "0.103",
+    "0.05"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "The square root of 2 (1.414), the value the 1/m variance argument predicts, lies inside the interval.",
+   "display_values": [
+    "2",
+    "1.414"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "Averaged over 8 intervals (4 seeds x 2 systems), BLEU intervals were 1.92 BLEU points wide at ratio 1.0 (range 1.76 to 2.16) and 2.68 points wide at ratio 0.5 (range 2.59 to 2.85).",
+   "display_values": [
+    "8",
+    "4",
+    "2",
+    "1.92",
+    "1.0",
+    "1.76",
+    "2.16",
+    "2.68",
+    "0.5",
+    "2.59",
+    "2.85"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "For the length ratio score, the width ratio averaged 1.416 over 4 of 4 seeds, interval [1.358, 1.474], half-width 0.058; mean width 0.0187 at ratio 1.0 and 0.0265 at ratio 0.5.",
+   "display_values": [
+    "1.416",
+    "4",
+    "1.358",
+    "1.474",
+    "0.058",
+    "0.0187",
+    "1.0",
+    "0.0265",
+    "0.5"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "compare-mt 0.2.10 reproduced 6 of 6 full-set point scores in Table 1 to within 0.005: BLEU 22.43 and 24.03, RIBES 80.00 and 80.00, length ratio 0.9479 and 0.9382.",
+   "display_values": [
+    "0.2.10",
+    "6",
+    "1",
+    "0.005",
+    "22.43",
+    "24.03",
+    "80.00",
+    "0.9479",
+    "0.9382"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "Seed-to-seed SD on the evaluation lines was 0.065, while the 4-seed design assumed 0.023, measured over 5 seeds on lines 1 to 1,000.",
+   "display_values": [
+    "0.065",
+    "4",
+    "0.023",
+    "5",
+    "1",
+    "1,000"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "compare-mt 0.2.10 crashes when it bootstraps the length ratio with no source file (TypeError, sign_utils.py line 56), although the paper's appendix command does exactly that.",
+   "display_values": [
+    "0.2.10",
+    "56"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "A separately implemented validation passed 9 of 9 checks with a maximum absolute difference of 0 across the 8 per-seed records and rejected 9 of 9 planted corruptions.",
+   "display_values": [
+    "9",
+    "0",
+    "8"
+   ]
+  },
+  {
+   "id": "C13",
+   "text": "A clean rerun matched 76 of 76 fields within 1e-9.",
+   "display_values": [
+    "76",
+    "1e-9"
+   ]
+  },
+  {
+   "id": "C14",
+   "text": "More seeds, the Figure 2 training-frequency run and a novelty search were not run.",
+   "display_values": [
+    "2"
+   ]
+  },
+  {
+   "id": "C15",
+   "text": "Per seed, the BLEU interval widths in BLEU points (PBMT, NMT) at ratio 1.0 and then at ratio 0.5 were: seed 0, 1.95 and 1.76, then 2.85 and 2.59; seed 1, 1.90 and 1.89, then 2.68 and 2.64; seed 2, 2.16 and 1.96, then 2.71 and 2.68; seed 3, 1.90 and 1.80, then 2.68 and 2.60.",
+   "display_values": [
+    "0",
+    "1.95",
+    "1.76",
+    "2.85",
+    "2.59",
+    "1",
+    "1.90",
+    "1.89",
+    "2.68",
+    "2.64",
+    "2",
+    "2.16",
+    "1.96",
+    "2.71",
+    "3",
+    "1.80",
+    "2.60",
+    "1.0",
+    "0.5"
+   ]
+  }
+ ],
+ "systems": [
+  "PBMT",
+  "NMT"
+ ],
+ "seeds": [
+  {
+   "seed": 0,
+   "width_ratio": 1.4645419613098611,
+   "widths_r10": [
+    1.9509733482516474,
+    1.7648863708504798
+   ],
+   "widths_r05": [
+    2.8459689441781997,
+    2.5949844474700043
+   ]
+  },
+  {
+   "seed": 1,
+   "width_ratio": 1.4056333364468538,
+   "widths_r10": [
+    1.9044280705311678,
+    1.8852394327079196
+   ],
+   "widths_r05": [
+    2.6820558202766875,
+    2.644878827424577
+   ]
+  },
+  {
+   "seed": 2,
+   "width_ratio": 1.312572557568443,
+   "widths_r10": [
+    2.161082412635391,
+    1.9550100244328448
+   ],
+   "widths_r05": [
+    2.7112135914488604,
+    2.679502175514873
+   ]
+  },
+  {
+   "seed": 3,
+   "width_ratio": 1.4285244236793038,
+   "widths_r10": [
+    1.902613608306762,
+    1.7963977567591272
+   ],
+   "widths_r05": [
+    2.6804967035438487,
+    2.601541612541343
+   ]
+  }
+ ],
+ "bleu": {
+  "mean": 1.4028180697511154,
+  "ci95": [
+   1.2996161012602443,
+   1.5060200382419866
+  ],
+  "ratios": [
+   1.4645419613098611,
+   1.4056333364468538,
+   1.312572557568443,
+   1.4285244236793038
+  ]
+ },
+ "sentences": 1445,
+ "num_samples": 1000,
+ "data_sha256": "cb97573cb32498c5aec0a91ebeac25a5e47987f6bacdda8cb2863dde4f7e8052"
+}

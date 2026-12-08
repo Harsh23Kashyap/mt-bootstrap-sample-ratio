@@ -1,0 +1,9 @@
+{
+ "slug": "mt-bootstrap-sample-ratio",
+ "institution": "Carnegie Mellon University",
+ "area": "natural language processing: machine translation evaluation (bootstrap significance in compare-mt)",
+ "accent": "#0b4141",
+ "type_pairing": "Hoefler Text headings / Seravek text / Menlo figures",
+ "archetype": "bootstrap-report split: question and the paper's Table 1 on the left, the interval ruler on the right, then one seed bench below",
+ "signature": "interval brackets: each BLEU interval drawn as a square bracket pair on one ruler, the ratio 1.0 bracket nested inside the longer ratio 0.5 bracket"
+}
